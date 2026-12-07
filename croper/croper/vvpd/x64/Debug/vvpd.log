@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (vvpd.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  croper.cpp
+D:\prog c++\vvpd\croper\vvpd\croper.cpp(35,17): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+D:\prog c++\vvpd\croper\vvpd\croper.cpp(65,17): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  vvpd.vcxproj -> D:\prog c++\vvpd\croper\x64\Debug\croper.exe
